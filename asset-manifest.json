@@ -1,7 +1,7 @@
 {
   "files": {
     "main.css": "/static/css/main.347cdf4f.css",
-    "main.js": "/static/js/main.5a554e48.js",
+    "main.js": "/static/js/main.ee23444f.js",
     "static/js/453.05dbc509.chunk.js": "/static/js/453.05dbc509.chunk.js",
     "static/media/contact2.png": "/static/media/contact2.ef5aeb5b5e9c5bc09916.png",
     "static/media/Shrey-Raval.png": "/static/media/Shrey-Raval.907aa57e7bf073911432.png",
@@ -21,11 +21,11 @@
     "static/media/uae.svg": "/static/media/uae.55693bd63d5414e7b9ffae6073409072.svg",
     "index.html": "/index.html",
     "main.347cdf4f.css.map": "/static/css/main.347cdf4f.css.map",
-    "main.5a554e48.js.map": "/static/js/main.5a554e48.js.map",
+    "main.ee23444f.js.map": "/static/js/main.ee23444f.js.map",
     "453.05dbc509.chunk.js.map": "/static/js/453.05dbc509.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.347cdf4f.css",
-    "static/js/main.5a554e48.js"
+    "static/js/main.ee23444f.js"
   ]
 }
